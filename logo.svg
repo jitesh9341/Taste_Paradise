@@ -1,0 +1,25 @@
+<svg width="140" height="140" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffc857"/>
+      <stop offset="100%" stop-color="#ffb300"/>
+    </linearGradient>
+    <radialGradient id="inner-glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#fff1dd" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#fff1dd" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="10" y="10" width="120" height="120" rx="34" fill="url(#logo-grad)" />
+  <path d="M45 44c8-9 24-10 35-2 6 4 10 11 10 18 0 8-5 12-11 15-4 2-10 4-18 1-10-4-16-12-16-25z" fill="rgba(255,255,255,0.16)" />
+  <path d="M47 72c4 4 11 6 20 4 7-1 11-4 14-8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+  <path d="M52 90c7-6 18-9 28-7 7 1 11 4 15 9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+  <path d="M54 52c0-6 4-11 10-11h18c5 0 10 5 10 11v18c0 6-4 11-10 11h-18c-6 0-10-5-10-11V52z" fill="none" stroke="#fff" stroke-width="4" />
+  <path d="M66 70h12" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+  <path d="M58 58h6" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+  <path d="M84 58h6" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+  <circle cx="80" cy="52" r="3" fill="#fff" />
+  <circle cx="60" cy="52" r="3" fill="#fff" />
+  <path d="M72 38c0-3 2-5 5-5s5 2 5 5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" />
+  <circle cx="70" cy="70" r="8" fill="url(#inner-glow)" />
+  <circle cx="70" cy="70" r="4" fill="#fff" />
+</svg>
